@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title description">
+  <title id="title">Abstract developer profile illustration</title>
+  <desc id="description">A dark geometric portrait placeholder with a teal accent.</desc>
+  <rect width="600" height="600" fill="#171c22"/>
+  <circle cx="300" cy="225" r="105" fill="#55d6be"/>
+  <path d="M120 560c22-138 91-210 180-210s158 72 180 210H120z" fill="#55d6be"/>
+  <circle cx="300" cy="225" r="76" fill="#0b0d10"/>
+  <path d="M207 556c16-93 54-149 93-149s77 56 93 149H207z" fill="#0b0d10"/>
+  <path d="M198 177c42-92 171-117 220-20-60-33-142-32-220 20z" fill="#293139"/>
+</svg>

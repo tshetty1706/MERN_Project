@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Alex Morgan, an IT student and aspiring software developer.">
+  <title>Alex Morgan | IT Student & Developer</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Alex Morgan, back to top">
+        <span class="brand-mark" aria-hidden="true">AM</span>
+        <span>Alex Morgan</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <p class="eyebrow">IT Student &amp; Aspiring Software Developer</p>
+          <h1 id="hero-title">I build thoughtful web experiences with clean, accessible code.</h1>
+          <p class="hero-lead">
+            Hi, I'm Alex Morgan. I enjoy turning ideas into responsive interfaces and learning
+            how the full stack works—from semantic HTML to modern application logic.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View Projects</a>
+            <a class="button button-secondary" href="#contact">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-profile" aria-label="Profile introduction">
+          <img src="assets/images/profile-placeholder.svg" alt="Abstract profile illustration for Alex Morgan">
+          <div class="profile-note">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Currently learning the MERN stack</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">Curious by nature, intentional by design.</h2>
+          <p>
+            I am an information technology student focused on becoming a dependable,
+            user-centered software developer.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-story">
+            <h3>My approach</h3>
+            <p>
+              I like to understand a problem before choosing a solution. My process starts with
+              clear structure, continues with accessible and responsive design, and ends with
+              careful testing.
+            </p>
+            <p>
+              My current interests include frontend engineering, responsive UI design, REST APIs,
+              and the practical foundations of full stack development.
+            </p>
+          </article>
+
+          <aside class="focus-card" aria-labelledby="focus-title">
+            <h3 id="focus-title">Current focus</h3>
+            <ul class="focus-list">
+              <li>Semantic HTML5 and modern CSS</li>
+              <li>JavaScript ES6+ fundamentals</li>
+              <li>React component thinking</li>
+              <li>Node.js and Express APIs</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Education</p>
+          <h2 id="education-title">A foundation built through continuous learning.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <p class="timeline-year">2023–2027</p>
+              <h3>Bachelor of Technology in Information Technology</h3>
+              <p class="timeline-school">ABC Institute of Technology</p>
+              <p>Current CGPA: 8.4 / 10</p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <p class="timeline-year">2021–2023</p>
+              <h3>Higher Secondary Education — Science</h3>
+              <p class="timeline-school">Central Higher Secondary School</p>
+              <p>Percentage: 91%</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2 id="projects-title">Selected work and learning projects.</h2>
+          <p>Each project demonstrates a focused set of frontend or full stack concepts.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-card-top">
+              <span class="project-number">01</span>
+              <span class="project-type">Frontend</span>
+            </div>
+            <h3>Responsive Portfolio Website</h3>
+            <p>
+              A semantic, mobile-first portfolio with accessible navigation and carefully
+              structured responsive layouts.
+            </p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/alex_morgan/portfolio-project" target="_blank" rel="noreferrer">
+                GitHub Repository
+              </a>
+              <span class="project-link-muted">Live demo coming soon</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card-top">
+              <span class="project-number">02</span>
+              <span class="project-type">JavaScript</span>
+            </div>
+            <h3>Task Planner</h3>
+            <p>
+              A lightweight browser task manager with filtering, local storage, and clear
+              interaction states.
+            </p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>JavaScript ES6+</li>
+              <li>DOM API</li>
+              <li>Local Storage</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/alex_morgan/task-planner" target="_blank" rel="noreferrer">
+                GitHub Repository
+              </a>
+              <a href="https://example.com" target="_blank" rel="noreferrer">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card-top">
+              <span class="project-number">03</span>
+              <span class="project-type">Full Stack</span>
+            </div>
+            <h3>Study Resource Hub</h3>
+            <p>
+              A resource-sharing application planned around reusable components, structured
+              APIs, and protected user actions.
+            </p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>React</li>
+              <li>Node.js</li>
+              <li>MongoDB</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/alex_morgan/study-resource-hub" target="_blank" rel="noreferrer">
+                GitHub Repository
+              </a>
+              <span class="project-link-muted">Live demo coming soon</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+        <div class="contact-intro">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let’s build something meaningful.</h2>
+          <p>
+            I am open to internship opportunities, collaboration, and conversations about
+            frontend development.
+          </p>
+
+          <address class="contact-details">
+            <a href="mailto:alex.morgan@example.com">
+              <span>Email</span>
+              alex.morgan@example.com
+            </a>
+            <a href="https://www.linkedin.com/in/alex_morgan" target="_blank" rel="noreferrer">
+              <span>LinkedIn</span>
+              linkedin.com/in/alex_morgan
+            </a>
+            <a href="https://github.com/alex_morgan" target="_blank" rel="noreferrer">
+              <span>GitHub</span>
+              github.com/alex_morgan
+            </a>
+          </address>
+        </div>
+
+        <form class="contact-form" action="#" method="get">
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required maxlength="80">
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required maxlength="120">
+          </div>
+
+          <div class="form-field">
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" required maxlength="120">
+          </div>
+
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required maxlength="1000"></textarea>
+          </div>
+
+          <button class="button button-primary" type="submit">Validate Message</button>
+          <p class="form-note">
+            This is a frontend-only demo form. It validates your input but does not send messages.
+          </p>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-layout">
+      <p>&copy; <span id="current-year">2026</span> Alex Morgan. Built with HTML, CSS, and JavaScript.</p>
+      <div class="footer-links">
+        <a href="https://github.com/alex_morgan" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/alex_morgan" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
