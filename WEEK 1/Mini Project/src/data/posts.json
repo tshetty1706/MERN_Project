@@ -1,0 +1,124 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Introduction to React",
+      "description": "Learn the basics of React and how to create reusable components.",
+      "category": "React",
+      "author": "John Doe",
+      "date": "2026-01-15",
+      "content": [
+        "React is a JavaScript library for building user interfaces from small, reusable pieces called components. A component is a function that returns JSX, which describes what should appear on the screen.",
+        "Starting with components makes an interface easier to understand and maintain. You can build a button, a card, or a navigation bar once and reuse it with different props."
+      ]
+    },
+    {
+      "id": 2,
+      "title": "React Props Explained",
+      "description": "Understand how props pass data from a parent component to a child.",
+      "category": "React",
+      "author": "Sarah Lee",
+      "date": "2026-01-20",
+      "content": [
+        "Props are values passed from a parent component to a child component. They allow a reusable component to display different text, numbers, arrays, or objects.",
+        "Props are read-only. A child should use the received values but should not change them directly. When a parent updates its state, React sends the new props to the child."
+      ]
+    },
+    {
+      "id": 3,
+      "title": "JavaScript Array Methods",
+      "description": "A beginner-friendly guide to map, filter, and other useful array methods.",
+      "category": "JavaScript",
+      "author": "Priya Shah",
+      "date": "2026-02-03",
+      "content": [
+        "Array methods help you transform or select values without writing long loops. The map method creates a new array by applying a function to every item.",
+        "The filter method creates a new array containing only items that pass a condition. These methods are especially useful when React renders lists from data."
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Understanding Async JavaScript",
+      "description": "Learn how promises and async functions handle asynchronous tasks.",
+      "category": "JavaScript",
+      "author": "David Kim",
+      "date": "2026-02-10",
+      "content": [
+        "JavaScript often performs tasks that take time, such as requesting data from a server. Promises represent a future result and let code continue without blocking the page.",
+        "Async and await provide a clearer way to work with promises. An async function can pause at an await expression until the promise finishes, then continue with the result."
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Responsive CSS Grid Layouts",
+      "description": "Create flexible and responsive page layouts with CSS Grid.",
+      "category": "Web Development",
+      "author": "Emma Wilson",
+      "date": "2026-02-18",
+      "content": [
+        "CSS Grid is designed for two-dimensional layouts. It lets you arrange items into rows and columns while keeping spacing consistent.",
+        "The repeat and minmax functions can create flexible grids. A grid with minmax and auto-fit can add or remove columns as the screen width changes."
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Semantic HTML Basics",
+      "description": "Use meaningful HTML elements to create accessible page structure.",
+      "category": "Web Development",
+      "author": "Noah Brown",
+      "date": "2026-02-24",
+      "content": [
+        "Semantic HTML uses elements that describe their purpose. Header, nav, main, section, article, and footer make a page structure easier to understand.",
+        "Semantic structure helps browsers, screen readers, and other tools interpret the page. It also makes your code more readable for other developers."
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Getting Started with Node.js",
+      "description": "Learn the basic ideas behind Node.js and server-side JavaScript.",
+      "category": "Backend",
+      "author": "Ava Patel",
+      "date": "2026-03-01",
+      "content": [
+        "Node.js allows JavaScript to run outside the browser. It is commonly used to create servers, work with files, and build backend APIs.",
+        "A Node.js application begins with JavaScript modules and functions. From there, a framework such as Express can help organize routes and HTTP responses."
+      ]
+    },
+    {
+      "id": 8,
+      "title": "REST API Fundamentals",
+      "description": "A simple introduction to routes, requests, responses, and HTTP methods.",
+      "category": "Backend",
+      "author": "Michael Chen",
+      "date": "2026-03-08",
+      "content": [
+        "A REST API uses HTTP requests to access or change resources. Common methods include GET for reading, POST for creating, PUT for replacing, and DELETE for removing.",
+        "A route connects an HTTP method and URL to a server action. The server responds with a status code and data, often formatted as JSON."
+      ]
+    },
+    {
+      "id": 9,
+      "title": "React State with useState",
+      "description": "Learn how state changes trigger updates in a React interface.",
+      "category": "React",
+      "author": "Olivia Martin",
+      "date": "2026-03-12",
+      "content": [
+        "The useState hook adds state to a functional React component. A state variable stores a value that can change after user interaction.",
+        "Calling the state setter tells React to re-render the component. The interface then displays the latest value without manually changing the DOM."
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Browser Storage Basics",
+      "description": "Compare local storage and session storage for simple frontend data.",
+      "category": "Web Development",
+      "author": "Liam Garcia",
+      "date": "2026-03-17",
+      "content": [
+        "Browser storage lets a frontend keep simple data between page visits. Local storage persists until it is removed, while session storage lasts for the current tab session.",
+        "Both storage types save strings as key-value pairs. They are useful for small preferences or practice data, but sensitive information should not be stored there."
+      ]
+    }
+  ]
+}
